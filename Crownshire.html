@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Crownvale • A logic puzzle</title>
+<title>Crownshire • A logic puzzle</title>
 <style>
 :root {
   --ink:#213f42; --accent:#17645b; --paper:#fffdf5; --line:#d9dfd5;
@@ -213,7 +213,7 @@ input[type=checkbox] {width:20px; height:20px; margin-left:auto}
 <path id="edgeR" fill="#153e40" d="M1185 1002Q1491 894 1603 832V1002Z"/>
 </svg>
 <header>
-  <h1><svg class="logo" aria-hidden="true"><use href="#crest"/></svg>Crownvale</h1>
+  <h1><svg class="logo" aria-hidden="true"><use href="#crest"/></svg>Crownshire</h1>
   <nav aria-label="Game options">
     <button id="help" aria-label="How to play"><svg class="icon"><use href="#book"/></svg><span>How to play</span></button>
     <button id="stats" aria-label="Statistics" title="Statistics"><svg class="icon"><use href="#chart"/></svg></button>
@@ -367,7 +367,7 @@ landscape();
 
 const palette = ["#c4aff0","#ffda80","#faac82","#80d4bc","#f5a3ba","#8fc9f1","#b4d97e","#f1bd90","#9eacf3","#e4a5e0","#6bd5e3","#e5e78a"];
 const instructions = 'Tap once to mark '+icon("x")+'<b>·</b> Tap twice to place '+crown;
-const prefix = "crownvale.v1.";
+const prefix = "crownshire.v1.";
 function read(key, fallback) {
   try { return JSON.parse(localStorage.getItem(prefix+key)) ?? fallback; }
   catch { return fallback; }

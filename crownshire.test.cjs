@@ -1,10 +1,10 @@
-// Run with node --test crownvale.test.cjs
+// Run with node --test crownshire.test.cjs
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
 const vm = require("node:vm");
-const html = fs.readFileSync(path.join(__dirname,"Crownvale.html"), "utf8");
+const html = fs.readFileSync(path.join(__dirname,"Crownshire.html"), "utf8");
 const engine = html.match(/<script id="engine">([\s\S]+?)<\/script>/)[1];
 const {generate, attacks} = vm.compileFunction(engine + "\nreturn {generate, attacks};")();
 

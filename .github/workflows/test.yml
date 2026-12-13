@@ -13,4 +13,4 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 22
-      - run: node --test crownvale.test.cjs
+      - run: node --test crownshire.test.cjs
